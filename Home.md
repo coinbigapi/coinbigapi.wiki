@@ -1,1 +1,1 @@
-Welcome to the coinbigapi wiki!
+HelloWorld
