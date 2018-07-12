@@ -578,7 +578,7 @@ type: buy/sell
 | sign   | String   | 否   | 请求参数的签名                                               |
 | symbol      | String   | 是   | btc_usdt: 比特币                                             |
 
-> 备注：市价单的price表示的含义是金额
+> 备注：市价买单的price表示的含义是金额
 
 返回结果
 
