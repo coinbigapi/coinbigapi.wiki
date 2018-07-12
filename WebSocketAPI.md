@@ -3,7 +3,7 @@
 
 订阅路径:
 
-> wss://www.coinbig.com/api/publics/websocket
+> wss://ws.coinbig.com/ws
 
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
 

@@ -573,8 +573,8 @@ type: buy/sell
 | apikey | String   | 是   | 用户申请的apiKey                                             |
 | time       | Long  | 是    | 时间戳        |
 | type   | String   | 是   | 买卖类型: 限价单(buy/sell) 市价单(buy_market/sell_market)    |
-| price  | double   | 否   | 下单价格 [限价买单(必填) |
-| amount | double   | 否   | 交易数量 [限价卖单（必填) |
+| price  | double   | 否   | 下单价格 [限价买、卖单(必填)市价买单必填 |
+| amount | double   | 否   | 交易数量 [限价买、卖单（必填) 市价卖单必填|
 | sign   | String   | 否   | 请求参数的签名                                               |
 | symbol      | String   | 是   | btc_usdt: 比特币                                             |
 返回结果
