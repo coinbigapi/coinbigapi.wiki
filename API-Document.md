@@ -9,7 +9,7 @@
 User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
 ```
 
-**API的POST请求有IP限制：可登录官网在个人中心中查看登录IP**
+**API的POST请求有IP限制：可通过接口获取**
 
 
 
