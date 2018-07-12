@@ -31,11 +31,11 @@ string[] parameters={
 "amount=1.0"};
 ```
 
-生成待签名的字符串 `amount=1.0&apikey=c821db84-6fbd-11e4-a9e3-c86000d26d7c&price=680&symbol=btc_cny&type=buy`
+生成待签名的字符串 `apikey=080FBD7EECA02B605111C503BD0DDF94&size=20&symbol=btc_usdt&time=1531365991525&type=1,2,3,4,5,6`
 
 将待签名字符串添加私钥参数生成最终待签名字符串。
 
-例如： `amount=1.0&apikey=c821db84-6fbd-11e4-a9e3-c86000d26d7c&price=680&symbol=btc_cny&type=buy&secret_key=secretKey`
+例如： `apikey=080FBD7EECA02B605111C503BD0DDF94&size=20&symbol=btc_usdt&time=1531365991525&type=1,2,3,4,5,6&secret_key=secretKey`
 
 
 
@@ -792,7 +792,32 @@ bids :买方深度
 }
 ```
 
+#### 21. 获取请求的IP和服务器时间
 
+请求路径
+
+> /api/publics/v1/getClientIpAndServerTime
+
+请求方式
+
+> GET
+
+请求参数
+
+> 无
+
+返回结果
+
+```js
+{
+    "code": 0,
+    "msg": "操作成功",
+    "data": {
+        "ip": "103.71.237.113",
+        "time": 1531365483896 //单位毫秒
+    }
+}
+```
 
 
 
