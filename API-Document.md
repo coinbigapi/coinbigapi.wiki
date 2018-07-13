@@ -25,6 +25,7 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like
 ```java
 string[] parameters={
 "apikey=c821db84-6fbd-11e4-a9e3-c86000d26d7c",
+
 "symbol=btc_cny",
 "type=buy",
 "price=680",
@@ -228,7 +229,7 @@ type: buy/sell
                 "avg_price": 0,平均成交价
                 "isLimit": 0,是否是限价单，0为限价单，1市价单
                 "entrustType": 0,类型:0买入,1卖出
-                "create_date": "2018-07-12 14:16:32",委托时间
+                "create_date": 1529929020000,委托时间
                 "order_id": 11531376191668,订单ID
                 "status": 1,1,状态:1：未完成,2：部分成交,3：完全成交,4：用户撤销、5：部分撤销、6：成交失败
                 "leftCount": 0.3385 1未成交数量
@@ -368,8 +369,8 @@ type: buy/sell
                 "HAND": 999999923.2,
                 "CB": 999999923.2
             },
-            "asset": {总资产(当前余额+冻结余额)
-                "total": 11999999078.400002
+            "asset": {
+                "total": 11999999078.400002总资产(当前余额+冻结余额)单位USDT
             },
             "freezed": {账户冻结余额
                 "BTC": 1,
@@ -546,7 +547,7 @@ type: buy/sell
             "last": 7000,最新成交价
             "low": 0,最低价
             "buy": 0,买一价
-            "sell": "100.0000"卖一价
+            "sell": 100.0000卖一价
         }
     }
 }
@@ -670,9 +671,9 @@ bids :买方深度
         "tradeMappingId": 27,
         "asks": [
             {
-                "price": "100.0000",
+                "price": 100.0000,
                 "quantity": "1.0000",
-                "quantityCount": "1.0000",
+                "quantityCount": 1.0000,
                 "priceDec": 100,
                 "quantityDec": 1,
                 "quantityCountDec": 1
