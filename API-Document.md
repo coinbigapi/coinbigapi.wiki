@@ -823,8 +823,8 @@ bids :买方深度
   "code": 0,
   "msg": "操作成功",
   "data": {
-    "miningDifficultyTime": 6,//挖矿难度数量
-    "miningDifficultyCount": 1000//挖矿难度时间区段
+    "miningDifficultyTime": 6,//挖矿难度时间区段
+    "miningDifficultyCount": 1000// 挖矿难度数量
   }
 }
 ```
