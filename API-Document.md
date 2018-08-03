@@ -764,10 +764,11 @@ bids :买方深度
     "msg": "操作成功",
     "data": [
             {
-                "createTime": 1530179625630,
+                "createTime": 10:13:03,//创建时间
                 "price": 0.01,
                 "isNewBuy": 0,//成交方向0卖1买
-                "count": 1.2
+                "count": 1.2,
+                "addtimL":1533262383411 //创建时间
             }
        ]
 }
