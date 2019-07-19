@@ -24,7 +24,7 @@ Such as：Sign the following parameters
 
 ```java
 string[] parameters={
-"apikey=c821db84-6fbd-11e4-a9e3-c86000d26d7c",
+"apikey=080FBD7EECA02B605111C503BD0DDF94",
 
 "symbol=btc_cny",
 "type=buy",
@@ -436,7 +436,7 @@ Return result
         "orderinfo": {
             "price": 100,委托价格
             "count": 1,委托数量
-            "avg_price": 0,平均成交价
+            "avg_price": 0,成交额
             "isLimit": 0,yes否yes限价单，0为限价单，1市价单
             "entrustType": 1,类型:0买入,1卖出
             "create_date": 1530879291000,委托时间
