@@ -11,7 +11,7 @@
 `需链接 websocket api`
 
 * [COINBIG API (EN) ](https://github.com/coinbigapi/coinbigapi/wiki/COINBIG-API-Document(EN))
-`需链接 websocket api`
+`Get the English version of the API`
 
 
 
