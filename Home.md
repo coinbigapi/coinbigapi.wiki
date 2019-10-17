@@ -10,7 +10,8 @@
 * [WebScoket API 说明](https://github.com/coinbigapi/coinbigapi/wiki/WebSocketAPI)
 `需链接 websocket api`
 
-
+* [COINBIG API (EN) ](https://github.com/coinbigapi/coinbigapi/wiki/COINBIG-API-Document(EN))
+`需链接 websocket api`
 
 
 
