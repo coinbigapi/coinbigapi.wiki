@@ -678,7 +678,7 @@ Request parameter
 | type               | String             | yes          | Trading type: Limit order (buy/sell) Market order (buy_market/sell_market) |
 | price              | double             | no           | Order price [Limit purchase order (Required)                 |
 | amount             | double             | no           | Number of transactions [Limit sell order（Required)          |
-| sign               | String             | no           | Request parameter的Signature                                 |
+| sign               | String             | no           | Request parameter Signature                                 |
 | symbol             | String             | yes          | btc_usdt: Bitcoin                                            |
 
 Remarks: The price expressed by the market price is the amount
@@ -967,7 +967,7 @@ Request parameter
 | **parameter name** | **Parameter Type** | **Required** | **Description**   |
 | ------------------ | ------------------ | ------------ | ----------------- |
 | apikey             | String             | yes          | Public key        |
-| time               | String             | yes          | Timestamp(毫秒值) |
+| time               | String             | yes          | Timestamp |
 | sign               | String             | yes          | Signature         |
 
 Return result
@@ -1005,7 +1005,7 @@ Request parameter
 | **parameter name** | **Parameter Type** | **Required** | **Description**   |
 | ------------------ | ------------------ | ------------ | ----------------- |
 | apikey             | String             | yes          | Public key        |
-| time               | String             | yes          | Timestamp(毫秒值) |
+| time               | String             | yes          | Timestamp |
 | sign               | String             | yes          | Signature         |
 
 Return result
