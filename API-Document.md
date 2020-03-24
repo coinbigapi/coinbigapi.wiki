@@ -51,7 +51,7 @@ string[] parameters={
 
 > 构造签名时,使用的私钥字段名称：secret_key
 
-> 统一的API调用站点：https://www.coinbig.com
+> 统一的API调用站点：https://www.coinbig.com 国外，https://www.coinbig.org https://www.coinbig.in  国内。
 
 > 如果不确定生成签名是否正确，可使用工具进行校验
 
@@ -83,7 +83,7 @@ string[] parameters={
 
 请求路径
 
-> /api/publics/v1/order_fee
+> /api/publics/vip/order_fee
 
 请求方式
 
@@ -124,7 +124,7 @@ string[] parameters={
 
 请求路径
 
-> /api/publics/v1/account_records
+> /api/publics/vip/account_records
 
 请求方式
 
@@ -169,7 +169,7 @@ string[] parameters={
 
 请求路径
 
-> /api/publics/v1/trades
+> /api/publics/vip/trades
 
 请求方式
 
@@ -201,7 +201,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/orders_info
+> /api/publics/vip/orders_info
 
 请求方式
 
@@ -256,7 +256,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/kline
+> /api/publics/vip/kline
 
 请求方式
 
@@ -300,7 +300,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/userinfoBySymbol
+> /api/publics/vip/userinfoBySymbol
 
 请求方式
 
@@ -336,7 +336,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/userinfo
+> /api/publics/vip/userinfo
 
 请求方式
 
@@ -405,7 +405,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/order_info
+> /api/publics/vip/order_info
 
 请求方式
 
@@ -454,7 +454,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/cancel_order
+> /api/publics/vip/cancel_order
 
 请求方式
 
@@ -488,7 +488,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/symbols
+> /api/publics/vip/symbols
 
 请求方式
 
@@ -526,7 +526,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/ticker
+> /api/publics/vip/ticker
 
 请求方式
 
@@ -567,7 +567,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/trade
+> /api/publics/vip/trade
 
 请求方式
 
@@ -610,7 +610,7 @@ type: buy/sell
 
 请求路径
 
-> /api/publics/v1/depth
+> /api/publics/vip/depth
 
 请求方式
 
@@ -655,7 +655,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/depthList
+> /api/publics/vip/depthList
 
 请求方式
 
@@ -700,7 +700,7 @@ bids :买方深度
 
 请求路径
 
->  /api/publics/v1/listSymbolPrecision
+>  /api/publics/vip/listSymbolPrecision
 
 
 
@@ -740,7 +740,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/getNewTrades
+> /api/publics/vip/getNewTrades
 
 
 
@@ -778,7 +778,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/getClientIpAndServerTime
+> /api/publics/vip/getClientIpAndServerTime
 
 请求方式
 
@@ -807,7 +807,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/getTheDifficultyWithMining
+> /api/publics/vip/getTheDifficultyWithMining
 
 请求方式
 
@@ -842,7 +842,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/getUserAmountMining
+> /api/publics/vip/getUserAmountMining
 
 请求方式
 
@@ -876,7 +876,7 @@ bids :买方深度
 
 请求路径
 
-> /api/publics/v1/tickers
+> /api/publics/vip/tickers
 
 请求方式
 
