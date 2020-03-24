@@ -72,7 +72,7 @@ The access frequency exceeds the limit frequency of the interface. For example, 
 
 Request path
 
-/api/publics/v1/order_fee
+/api/publics/vip/order_fee
 
 Request method
 
@@ -120,7 +120,7 @@ Return result
 
 Request path
 
-/api/publics/v1/account_records
+/api/publics/vip/account_records
 
 Request method
 
@@ -177,7 +177,7 @@ Return result
 
 Request path
 
-/api/publics/v1/trades
+/api/publics/vip/trades
 
 Request method
 
@@ -208,7 +208,7 @@ Remarks: Take up to 60 records after sorting according to the order refresh time
 
 Request path
 
-/api/publics/v1/orders_info
+/api/publics/vip/orders_info
 
 Request method
 
@@ -275,7 +275,7 @@ Return result
 
 Request path
 
-/api/publics/v1/kline
+/api/publics/vip/kline
 
 Request method
 
@@ -328,7 +328,7 @@ Return result
 
 Request path
 
-/api/publics/v1/userinfoBySymbol
+/api/publics/vip/userinfoBySymbol
 
 Request method
 
@@ -371,7 +371,7 @@ Return result
 
 Request path
 
-/api/publics/v1/userinfo
+/api/publics/vip/userinfo
 
 Request method
 
@@ -473,7 +473,7 @@ Return result
 
 Request path
 
-/api/publics/v1/order_info
+/api/publics/vip/order_info
 
 Request method
 
@@ -532,7 +532,7 @@ Return result
 
 Request path
 
-/api/publics/v1/cancel_order
+/api/publics/vip/cancel_order
 
 Request method
 
@@ -565,7 +565,7 @@ Return result
 
 Request path
 
-/api/publics/v1/symbols
+/api/publics/vip/symbols
 
 Request method
 
@@ -611,7 +611,7 @@ Return result
 
 Request path
 
-/api/publics/v1/ticker
+/api/publics/vip/ticker
 
 Request method
 
@@ -661,7 +661,7 @@ Return result
 
 Request path
 
-/api/publics/v1/trade
+/api/publics/vip/trade
 
 Request method
 
@@ -705,7 +705,7 @@ Return result
 
 Request path
 
-/api/publics/v1/depth
+/api/publics/vip/depth
 
 Request method
 
@@ -762,7 +762,7 @@ bids :Buyer depth
 
 Request path
 
-/api/publics/v1/depthList
+/api/publics/vip/depthList
 
 Request method
 
@@ -822,7 +822,7 @@ Return result
 
 Request path
 
-/api/publics/v1/listSymbolPrecision
+/api/publics/vip/listSymbolPrecision
 
 Request method
 
@@ -874,7 +874,7 @@ Return result
 
 Request path
 
-/api/publics/v1/getNewTrades
+/api/publics/vip/getNewTrades
 
 Request method
 
@@ -920,7 +920,7 @@ Return result
 
 Request path
 
-/api/publics/v1/getClientIpAndServerTime
+/api/publics/vip/getClientIpAndServerTime
 
 Request method
 
@@ -954,7 +954,7 @@ Return result
 
 Request path
 
-/api/publics/v1/getTheDifficultyWithMining
+/api/publics/vip/getTheDifficultyWithMining
 
 Request method
 
@@ -992,7 +992,7 @@ Return result
 
 Request path
 
-/api/publics/v1/getUserAmountMining
+/api/publics/vip/getUserAmountMining
 
 Request method
 
@@ -1032,7 +1032,7 @@ Return result
 
 Request path
 
-/api/publics/v1/tickers
+/api/publics/vip/tickers
 
 Request method
 
